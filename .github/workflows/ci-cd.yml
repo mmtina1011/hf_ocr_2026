@@ -1,0 +1,21 @@
+name: OCR hw
+# When a push is made to the main branch, this workflow will run
+on:
+  push:
+    branches: [ "main" ]
+# This workflow will build and test the OCR application using a docker container
+jobs:
+  build-and-test:
+  # The type of runner that the job will run on
+    runs-on: ubuntu-latest
+    steps:
+    - name: Kod lekerese a repositorybol
+      uses: actions/checkout@v3
+
+    - name: Rendszer ellenőrzése
+      run: |
+        echo "A CI pipeline elindult!"
+        echo "Ez a szerver fogja tesztelni a kodot, nem a sajat gepem."
+      
+    - name: Docker image build
+      run: echo "docker container buildelese lesz majd itt"
