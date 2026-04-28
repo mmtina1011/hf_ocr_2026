@@ -18,4 +18,7 @@ jobs:
         echo "Ez a szerver fogja tesztelni a kodot, nem a sajat gepem."
       
     - name: Docker image build
-      run: echo "docker container buildelese lesz majd itt"
+      run: |
+        echo "Docker kontener epitese az OCR alkalmazashoz..."
+        docker build -t my-ocr-app:latest .
+        echo "Sikeres build!"
